@@ -1,0 +1,41 @@
+# Nmap 7.98 scan initiated Wed Jun 10 09:12:18 2026 as: /usr/lib/nmap/nmap --privileged -A -T4 -oN nmap_results.txt 10.154.13.43
+Nmap scan report for 10.154.13.43
+Host is up (0.0011s latency).
+Not shown: 998 closed tcp ports (reset)
+PORT     STATE SERVICE VERSION
+22/tcp   open  ssh     OpenSSH 9.2p1 Debian 2+deb12u3 (protocol 2.0)
+| ssh-hostkey: 
+|   2048 c5:59:8c:3c:8f:5c:f1:79:83:ea:4c:82:1f:66:b7:da (RSA)
+|   256 3e:95:ee:3f:50:28:5c:68:c8:d6:b7:c4:3e:1b:40:33 (ECDSA)
+|_  256 cc:35:5e:33:66:03:82:1b:ba:80:29:a0:2d:42:0a:ee (ED25519)
+2222/tcp open  ssh     OpenSSH 9.2p1 Debian 2+deb12u3 (protocol 2.0)
+| ssh-hostkey: 
+|   2048 c5:59:8c:3c:8f:5c:f1:79:83:ea:4c:82:1f:66:b7:da (RSA)
+|   256 3e:95:ee:3f:50:28:5c:68:c8:d6:b7:c4:3e:1b:40:33 (ECDSA)
+|_  256 cc:35:5e:33:66:03:82:1b:ba:80:29:a0:2d:42:0a:ee (ED25519)
+MAC Address: 08:00:27:41:88:33 (Oracle VirtualBox virtual NIC)
+No exact OS matches for host (If you know what OS is running on it, see https://nmap.org/submit/ ).
+TCP/IP fingerprint:
+OS:SCAN(V=7.98%E=4%D=6/10%OT=22%CT=1%CU=36875%PV=Y%DS=1%DC=D%G=Y%M=080027%T
+OS:M=6A2962BE%P=x86_64-pc-linux-gnu)SEQ(SP=100%GCD=1%ISR=104%TI=Z%CI=Z%II=I
+OS:%TS=21)SEQ(SP=102%GCD=1%ISR=108%TI=Z%CI=Z%TS=21)SEQ(SP=102%GCD=1%ISR=109
+OS:%TI=Z%CI=Z%II=I%TS=21)SEQ(SP=104%GCD=1%ISR=108%TI=Z%CI=Z%II=I%TS=21)SEQ(
+OS:SP=FD%GCD=1%ISR=10B%TI=Z%CI=Z%II=I%TS=22)OPS(O1=M5B4ST11NWA%O2=M5B4ST11N
+OS:WA%O3=M5B4NNT11NWA%O4=M5B4ST11NWA%O5=M5B4ST11NWA%O6=M5B4ST11)WIN(W1=FE88
+OS:%W2=FE88%W3=FE88%W4=FE88%W5=FE88%W6=FE88)ECN(R=Y%DF=Y%T=40%W=FAF0%O=M5B4
+OS:NNSNWA%CC=Y%Q=)T1(R=Y%DF=Y%T=40%S=O%A=S+%F=AS%RD=0%Q=)T2(R=Y%DF=Y%T=40%W
+OS:=0%S=Z%A=S%F=AR%O=%RD=0%Q=)T3(R=Y%DF=Y%T=40%W=0%S=Z%A=O%F=AR%O=%RD=0%Q=)
+OS:T4(R=Y%DF=Y%T=40%W=0%S=A%A=Z%F=R%O=%RD=0%Q=)T5(R=Y%DF=Y%T=40%W=0%S=Z%A=S
+OS:+%F=AR%O=%RD=0%Q=)T6(R=Y%DF=Y%T=40%W=0%S=A%A=Z%F=R%O=%RD=0%Q=)T7(R=Y%DF=
+OS:Y%T=40%W=0%S=Z%A=S+%F=AR%O=%RD=0%Q=)U1(R=Y%DF=N%T=40%IPL=164%UN=0%RIPL=G
+OS:%RID=G%RIPCK=G%RUCK=G%RUD=G)IE(R=Y%DFI=N%T=40%CD=S)
+
+Network Distance: 1 hop
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+TRACEROUTE
+HOP RTT     ADDRESS
+1   1.09 ms 10.154.13.43
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Jun 10 09:12:30 2026 -- 1 IP address (1 host up) scanned in 11.36 seconds
